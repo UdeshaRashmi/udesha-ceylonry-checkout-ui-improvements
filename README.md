@@ -1,7 +1,6 @@
 UI/UX Improvements
 - Redesigned the checkout interface with a modern and user-friendly layout.
 - Introduced light and dark mode options to improve the user experience.
-- Added theme preference saving to remember the user's selected appearance.
 - Improved product cards to display product names, prices, and available stock clearly.
 - Organized the shopping cart to make product details and quantity controls easier to understand.
 - Improved the payment summary by grouping subtotal, discount, service charge, and final total.
@@ -20,6 +19,8 @@ Functional Improvements
 - Added automatic resetting of discount, service charge, and cash inputs after completing or clearing a sale.
 - Improved payment validation to prevent sales with insufficient cash.
 - Enhanced product search to support case-insensitive searches.
+
+
 Future Improvements
 - Add a sales history feature to view previously completed transactions.
 - Introduce database storage to preserve product, stock, and sales information.
